@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: GTEC ROS Messages
+title: GTEC ROS 2 Messages
 message: >-
   If you use this project, please cite it using the metadata
   from this file.
@@ -9,7 +9,7 @@ authors:
     affiliation: 'CITIC Research Center, University of A Coruña'
     given-names: Valentín
     family-names: Barral Vales
-repository-code: 'https://github.com/GTEC-UDC/rosmsgs'
+repository-code: 'https://github.com/atinfinity/gtec_msgs'
 abstract: |
-  This project contains a set of custom ROS message definitions used in several GTEC ROS nodes.
+  This project contains a set of custom ROS 2 message definitions used in several GTEC ROS 2 nodes.
 license: MIT
